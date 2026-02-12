@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Glass Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="weather-container glass">
+  <h1>🌤 Weather App</h1>
+
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter city name..." autocomplete="off">
+    <div id="suggestions"></div>
+  </div>
+
+  <div class="weather-info">
+    <h2 id="cityName">City</h2>
+    <img id="weatherIcon" src="" alt="">
+    <p id="condition">Condition</p>
+    <p>🌡 Temperature: <span id="temperature">--</span> °C</p>
+    <p>💧 Humidity: <span id="humidity">--</span> %</p>
+    <p>💨 Wind Speed: <span id="wind">--</span> km/h</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
